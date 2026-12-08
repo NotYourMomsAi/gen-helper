@@ -32,7 +32,9 @@ Your API keys are encrypted on your PC and only ever sent to the provider they b
 
 ## Updates
 
-Install a newer version over the old one. Your library, settings and keys stay.
+From 0.13.0 the app updates itself: it checks for a newer version when it starts (switch that off in Settings, under Updates) and shows a notice with **Download**, then **Restart now**. Nothing is downloaded until you say so.
+
+On an older version, or if you prefer, install a newer version over the old one. Either way your library, settings and keys stay.
 
 ## Feedback, commissions and requests
 

@@ -9,12 +9,14 @@ Gen Helper is a desktop app with no account and no server of its own.
 
 ## What leaves your PC
 
-Only the requests you make, sent straight from your PC to the service involved:
+Only the requests you make and the update check described below, sent straight from your PC to the service involved:
 
 - **TVmaze** and **TMDB** (TMDB only with your own key): show, movie and people lookups.
 - **Wikidata, Wikipedia and Wikimedia Commons:** YouTube channel facts, summaries and photos.
 - **YouTube** (only if you switch on the YouTube API with your own key): channel lookups.
 - **Siray** and the **AI providers you connect**: the prompts, settings and reference files you choose to send.
+
+**Update check** (from 0.13.0, on by default; switch it off in Settings, under Updates): when the app starts it asks GitHub, where the releases are published, whether a newer version exists. The request carries no account, key or library data; GitHub sees it like any visit to a public page. An update is only downloaded, also from GitHub, when you click Download.
 
 Gen Helper collects no analytics and sends nothing to its maker.
 
